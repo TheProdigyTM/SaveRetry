@@ -7,7 +7,12 @@ if not exist "READY-TO-INSTALL\SaveRetry" mkdir "READY-TO-INSTALL\SaveRetry"
 copy /y "src\bin\Release\SaveRetry\SaveRetry.dll" "READY-TO-INSTALL\SaveRetry\SaveRetry.dll"
 if errorlevel 1 goto fail
 if not exist "release" mkdir "release"
-powershell -NoProfile -Command "$t=Join-Path $env:TEMP 'SaveRetry-pkg'; if(Test-Path $t){Remove-Item $t -Recurse -Force}; $d=Join-Path $t 'SPT_Runtime\user\mods\SaveRetry'; New-Item -ItemType Directory -Path $d -Force | Out-Null; Copy-Item 'READY-TO-INSTALL\SaveRetry\SaveRetry.dll' $d; Compress-Archive -Path (Join-Path $t 'SPT_Runtime') -DestinationPath 'release\SaveRetry-0.1.0.zip' -Force; Remove-Item $t -Recurse -Force"
+if exist "release\pkg" rmdir /s /q "release\pkg"
+mkdir "release\pkg\SPT_Runtime\user\mods\SaveRetry"
+copy /y "READY-TO-INSTALL\SaveRetry\SaveRetry.dll" "release\pkg\SPT_Runtime\user\mods\SaveRetry\" >nul
+if exist "release\SaveRetry-0.1.0.zip" del "release\SaveRetry-0.1.0.zip"
+tar -a -c -f "release\SaveRetry-0.1.0.zip" -C "release\pkg" SPT_Runtime
+rmdir /s /q "release\pkg"
 if errorlevel 1 goto fail
 echo.
 echo DONE: %~dp0READY-TO-INSTALL\SaveRetry\SaveRetry.dll
