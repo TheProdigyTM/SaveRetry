@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>SaveRetry</RootNamespace>
+    <AssemblyName>SaveRetry</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Library</OutputType>
+    <Version>0.1.0</Version>
+    <OutputPath>bin\$(Configuration)\SaveRetry\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SPTarkov.Common" Version="4.1.*" />
+    <PackageReference Include="SPTarkov.DI" Version="4.1.*" />
+    <PackageReference Include="SPTarkov.Server.Core" Version="4.1.*" />
+    <PackageReference Include="SPTarkov.Reflection" Version="4.1.*" />
+  </ItemGroup>
+
+</Project>
