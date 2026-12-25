@@ -75,3 +75,7 @@ You need the .NET SDK. Double-click `BUILD.bat`. The DLL ends up in `READY-TO-IN
 Written by TheProdigalGoob with Claude (AI assistant), after a few days of chasing this bug together.
 
 MIT license.
+
+## Questions, bugs, ideas?
+Join the Goob's Workshop Discord: https://discord.gg/S4J2jrF7q2
+All my mods are free. Bug reports and requests are welcome there.
