@@ -70,12 +70,13 @@ You need the .NET SDK. Double-click `BUILD.bat`. The DLL ends up in `READY-TO-IN
 - Works with or without Fika.
 - Server-side only. Nothing for clients or friends to install.
 
+## 💬 Join the Discord
+
+Found a bug? Got an idea? Want to yell at the bots? Come hang out in Goob's Workshop, where I take requests and break things on purpose: https://discord.gg/S4J2jrF7q2
+
 ## Credits
 
 Written by TheProdigalGoob with Claude (AI assistant), after a few days of chasing this bug together.
 
 MIT license.
 
-## Questions, bugs, ideas?
-Join the Goob's Workshop Discord: https://discord.gg/S4J2jrF7q2
-All my mods are free. Bug reports and requests are welcome there.
